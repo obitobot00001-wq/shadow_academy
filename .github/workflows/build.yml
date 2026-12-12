@@ -24,6 +24,13 @@ jobs:
           channel: 'stable'
           cache: true
 
+      - name: Fix Android folder
+        run: |
+          flutter create --platforms=android --project-name=shadow_academy temp_app
+          rm -rf android
+          cp -r temp_app/android .
+          rm -rf temp_app
+
       - name: Get dependencies
         run: flutter pub get
 
