@@ -20,10 +20,8 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.24.0'
-          channel: 'stable'
-          cache: true
-
+          flutter-version: '3.27.1'
+       channel: 'stable' cache: true
       - name: Fix Android folder
         run: |
           flutter create --platforms=android --project-name=shadow_academy temp_app
